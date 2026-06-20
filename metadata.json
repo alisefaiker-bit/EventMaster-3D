@@ -1,0 +1,6 @@
+{
+  "name": "EventMaster 3D",
+  "description": "Simulador 3D en primera persona para orquestas, carretas y fiestas con sonido espacial, ecualizador e importación de audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
